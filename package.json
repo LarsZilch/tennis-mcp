@@ -1,0 +1,31 @@
+{
+  "name": "dtb-members-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for local DTB/nuLiga tennis club member exports",
+  "type": "module",
+  "private": true,
+  "main": "dist/server.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "dev": "tsx src/server.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.13.0",
+    "csv-parse": "^5.5.6",
+    "date-fns": "^3.6.0",
+    "dotenv": "^16.4.5",
+    "playwright": "^1.44.1",
+    "xlsx": "^0.18.5",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.2",
+    "tsx": "^4.15.6",
+    "typescript": "^5.4.5"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
